@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6C3FC5</color>
+    <color name="purple_dark">#4A2D99</color>
+    <color name="purple_light">#F0ECFC</color>
+    <color name="purple_border">#C4B8EE</color>
+    <color name="green_normal">#2EC27E</color>
+    <color name="red_high">#E24B4A</color>
+    <color name="amber_elevated">#EF9F27</color>
+    <color name="blue_low">#378ADD</color>
+    <color name="background">#F5F4FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#888888</color>
+</resources>
